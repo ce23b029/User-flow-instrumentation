@@ -1,0 +1,337 @@
+user_id,session_id,timestamp,event_name,step,click_count,process_version
+user_000,bas_session_000,2026-08-01T09:00:00,session_start,session_start,0,baseline
+user_000,bas_session_000,2026-08-01T09:12:00,product_search,Product Search,4,baseline
+user_000,bas_session_000,2026-08-01T09:27:00,product_details,Product Details,3,baseline
+user_000,bas_session_000,2026-08-01T09:35:00,add_to_cart,Add to Cart,3,baseline
+user_000,bas_session_000,2026-08-01T09:45:00,shipping_details,Shipping Details,3,baseline
+user_000,bas_session_000,2026-08-01T09:51:00,payment,Payment,2,baseline
+user_000,bas_session_000,2026-08-01T09:53:18,order_confirmation,Order Confirmation,2,baseline
+user_001,bas_session_001,2026-08-02T09:01:00,session_start,session_start,0,baseline
+user_001,bas_session_001,2026-08-02T09:13:00,product_search,Product Search,5,baseline
+user_001,bas_session_001,2026-08-02T09:28:00,product_details,Product Details,4,baseline
+user_001,bas_session_001,2026-08-02T09:36:00,add_to_cart,Add to Cart,2,baseline
+user_001,bas_session_001,2026-08-02T09:46:00,shipping_details,Shipping Details,2,baseline
+user_001,bas_session_001,2026-08-02T09:52:00,payment,Payment,1,baseline
+user_001,bas_session_001,2026-08-02T09:54:18,order_confirmation,Order Confirmation,1,baseline
+user_002,bas_session_002,2026-08-03T09:02:00,session_start,session_start,0,baseline
+user_002,bas_session_002,2026-08-03T09:14:00,product_search,Product Search,4,baseline
+user_002,bas_session_002,2026-08-03T09:29:00,product_details,Product Details,3,baseline
+user_002,bas_session_002,2026-08-03T09:37:00,add_to_cart,Add to Cart,2,baseline
+user_002,bas_session_002,2026-08-03T09:47:00,shipping_details,Shipping Details,2,baseline
+user_002,bas_session_002,2026-08-03T09:53:00,payment,Payment,1,baseline
+user_002,bas_session_002,2026-08-03T09:55:18,order_confirmation,Order Confirmation,1,baseline
+user_003,bas_session_003,2026-08-04T09:03:00,session_start,session_start,0,baseline
+user_003,bas_session_003,2026-08-04T09:15:00,product_search,Product Search,5,baseline
+user_003,bas_session_003,2026-08-04T09:30:00,product_details,Product Details,4,baseline
+user_003,bas_session_003,2026-08-04T09:38:00,add_to_cart,Add to Cart,3,baseline
+user_003,bas_session_003,2026-08-04T09:48:00,shipping_details,Shipping Details,3,baseline
+user_003,bas_session_003,2026-08-04T09:54:00,payment,Payment,2,baseline
+user_003,bas_session_003,2026-08-04T09:56:18,order_confirmation,Order Confirmation,2,baseline
+user_004,bas_session_004,2026-08-05T09:04:00,session_start,session_start,0,baseline
+user_004,bas_session_004,2026-08-05T09:16:00,product_search,Product Search,4,baseline
+user_004,bas_session_004,2026-08-05T09:31:00,product_details,Product Details,3,baseline
+user_004,bas_session_004,2026-08-05T09:39:00,add_to_cart,Add to Cart,2,baseline
+user_004,bas_session_004,2026-08-05T09:49:00,shipping_details,Shipping Details,2,baseline
+user_004,bas_session_004,2026-08-05T09:55:00,payment,Payment,1,baseline
+user_004,bas_session_004,2026-08-05T09:57:18,order_confirmation,Order Confirmation,1,baseline
+user_005,bas_session_005,2026-08-06T09:05:00,session_start,session_start,0,baseline
+user_005,bas_session_005,2026-08-06T09:17:00,product_search,Product Search,5,baseline
+user_005,bas_session_005,2026-08-06T09:32:00,product_details,Product Details,4,baseline
+user_005,bas_session_005,2026-08-06T09:40:00,add_to_cart,Add to Cart,2,baseline
+user_005,bas_session_005,2026-08-06T09:50:00,shipping_details,Shipping Details,2,baseline
+user_005,bas_session_005,2026-08-06T09:56:00,payment,Payment,1,baseline
+user_005,bas_session_005,2026-08-06T09:58:18,order_confirmation,Order Confirmation,1,baseline
+user_006,bas_session_006,2026-08-07T09:06:00,session_start,session_start,0,baseline
+user_006,bas_session_006,2026-08-07T09:18:00,product_search,Product Search,4,baseline
+user_006,bas_session_006,2026-08-07T09:33:00,product_details,Product Details,3,baseline
+user_006,bas_session_006,2026-08-07T09:41:00,add_to_cart,Add to Cart,3,baseline
+user_006,bas_session_006,2026-08-07T09:51:00,shipping_details,Shipping Details,3,baseline
+user_006,bas_session_006,2026-08-07T09:57:00,payment,Payment,2,baseline
+user_006,bas_session_006,2026-08-07T09:59:18,order_confirmation,Order Confirmation,2,baseline
+user_007,bas_session_007,2026-08-08T09:07:00,session_start,session_start,0,baseline
+user_007,bas_session_007,2026-08-08T09:19:00,product_search,Product Search,5,baseline
+user_007,bas_session_007,2026-08-08T09:34:00,product_details,Product Details,4,baseline
+user_007,bas_session_007,2026-08-08T09:42:00,add_to_cart,Add to Cart,2,baseline
+user_007,bas_session_007,2026-08-08T09:52:00,shipping_details,Shipping Details,2,baseline
+user_007,bas_session_007,2026-08-08T09:58:00,payment,Payment,1,baseline
+user_007,bas_session_007,2026-08-08T10:00:18,order_confirmation,Order Confirmation,1,baseline
+user_008,bas_session_008,2026-08-09T09:08:00,session_start,session_start,0,baseline
+user_008,bas_session_008,2026-08-09T09:20:00,product_search,Product Search,4,baseline
+user_008,bas_session_008,2026-08-09T09:35:00,product_details,Product Details,3,baseline
+user_008,bas_session_008,2026-08-09T09:43:00,add_to_cart,Add to Cart,2,baseline
+user_008,bas_session_008,2026-08-09T09:53:00,shipping_details,Shipping Details,2,baseline
+user_008,bas_session_008,2026-08-09T09:59:00,payment,Payment,1,baseline
+user_008,bas_session_008,2026-08-09T10:01:18,order_confirmation,Order Confirmation,1,baseline
+user_009,bas_session_009,2026-08-10T09:09:00,session_start,session_start,0,baseline
+user_009,bas_session_009,2026-08-10T09:21:00,product_search,Product Search,5,baseline
+user_009,bas_session_009,2026-08-10T09:36:00,product_details,Product Details,4,baseline
+user_009,bas_session_009,2026-08-10T09:44:00,add_to_cart,Add to Cart,3,baseline
+user_009,bas_session_009,2026-08-10T09:54:00,shipping_details,Shipping Details,3,baseline
+user_009,bas_session_009,2026-08-10T10:00:00,payment,Payment,2,baseline
+user_009,bas_session_009,2026-08-10T10:02:18,order_confirmation,Order Confirmation,2,baseline
+user_010,bas_session_010,2026-08-11T09:10:00,session_start,session_start,0,baseline
+user_010,bas_session_010,2026-08-11T09:22:00,product_search,Product Search,4,baseline
+user_010,bas_session_010,2026-08-11T09:37:00,product_details,Product Details,3,baseline
+user_010,bas_session_010,2026-08-11T09:45:00,add_to_cart,Add to Cart,2,baseline
+user_010,bas_session_010,2026-08-11T09:55:00,shipping_details,Shipping Details,2,baseline
+user_010,bas_session_010,2026-08-11T10:01:00,payment,Payment,1,baseline
+user_010,bas_session_010,2026-08-11T10:03:18,order_confirmation,Order Confirmation,1,baseline
+user_011,bas_session_011,2026-08-12T09:00:00,session_start,session_start,0,baseline
+user_011,bas_session_011,2026-08-12T09:12:00,product_search,Product Search,5,baseline
+user_011,bas_session_011,2026-08-12T09:27:00,product_details,Product Details,4,baseline
+user_011,bas_session_011,2026-08-12T09:35:00,add_to_cart,Add to Cart,2,baseline
+user_011,bas_session_011,2026-08-12T09:45:00,shipping_details,Shipping Details,2,baseline
+user_011,bas_session_011,2026-08-12T09:51:00,payment,Payment,1,baseline
+user_011,bas_session_011,2026-08-12T09:53:18,order_confirmation,Order Confirmation,1,baseline
+user_012,bas_session_012,2026-08-13T09:01:00,session_start,session_start,0,baseline
+user_012,bas_session_012,2026-08-13T09:13:00,product_search,Product Search,4,baseline
+user_012,bas_session_012,2026-08-13T09:28:00,product_details,Product Details,3,baseline
+user_012,bas_session_012,2026-08-13T09:36:00,add_to_cart,Add to Cart,3,baseline
+user_012,bas_session_012,2026-08-13T09:46:00,shipping_details,Shipping Details,3,baseline
+user_012,bas_session_012,2026-08-13T09:52:00,payment,Payment,2,baseline
+user_012,bas_session_012,2026-08-13T09:54:18,order_confirmation,Order Confirmation,2,baseline
+user_013,bas_session_013,2026-08-14T09:02:00,session_start,session_start,0,baseline
+user_013,bas_session_013,2026-08-14T09:14:00,product_search,Product Search,5,baseline
+user_013,bas_session_013,2026-08-14T09:29:00,product_details,Product Details,4,baseline
+user_013,bas_session_013,2026-08-14T09:37:00,add_to_cart,Add to Cart,2,baseline
+user_013,bas_session_013,2026-08-14T09:47:00,shipping_details,Shipping Details,2,baseline
+user_013,bas_session_013,2026-08-14T09:53:00,payment,Payment,1,baseline
+user_013,bas_session_013,2026-08-14T09:55:18,order_confirmation,Order Confirmation,1,baseline
+user_014,bas_session_014,2026-08-15T09:03:00,session_start,session_start,0,baseline
+user_014,bas_session_014,2026-08-15T09:15:00,product_search,Product Search,4,baseline
+user_014,bas_session_014,2026-08-15T09:30:00,product_details,Product Details,3,baseline
+user_014,bas_session_014,2026-08-15T09:38:00,add_to_cart,Add to Cart,2,baseline
+user_014,bas_session_014,2026-08-15T09:48:00,shipping_details,Shipping Details,2,baseline
+user_014,bas_session_014,2026-08-15T09:54:00,payment,Payment,1,baseline
+user_014,bas_session_014,2026-08-15T09:56:18,order_confirmation,Order Confirmation,1,baseline
+user_015,bas_session_015,2026-08-16T09:04:00,session_start,session_start,0,baseline
+user_015,bas_session_015,2026-08-16T09:16:00,product_search,Product Search,5,baseline
+user_015,bas_session_015,2026-08-16T09:31:00,product_details,Product Details,4,baseline
+user_015,bas_session_015,2026-08-16T09:39:00,add_to_cart,Add to Cart,3,baseline
+user_015,bas_session_015,2026-08-16T09:49:00,shipping_details,Shipping Details,3,baseline
+user_015,bas_session_015,2026-08-16T09:55:00,payment,Payment,2,baseline
+user_015,bas_session_015,2026-08-16T09:57:18,order_confirmation,Order Confirmation,2,baseline
+user_016,bas_session_016,2026-08-17T09:05:00,session_start,session_start,0,baseline
+user_016,bas_session_016,2026-08-17T09:17:00,product_search,Product Search,4,baseline
+user_016,bas_session_016,2026-08-17T09:32:00,product_details,Product Details,3,baseline
+user_016,bas_session_016,2026-08-17T09:40:00,add_to_cart,Add to Cart,2,baseline
+user_016,bas_session_016,2026-08-17T09:50:00,shipping_details,Shipping Details,2,baseline
+user_016,bas_session_016,2026-08-17T09:56:00,payment,Payment,1,baseline
+user_016,bas_session_016,2026-08-17T09:58:18,order_confirmation,Order Confirmation,1,baseline
+user_017,bas_session_017,2026-08-18T09:06:00,session_start,session_start,0,baseline
+user_017,bas_session_017,2026-08-18T09:18:00,product_search,Product Search,5,baseline
+user_017,bas_session_017,2026-08-18T09:33:00,product_details,Product Details,4,baseline
+user_017,bas_session_017,2026-08-18T09:41:00,add_to_cart,Add to Cart,2,baseline
+user_017,bas_session_017,2026-08-18T09:51:00,shipping_details,Shipping Details,2,baseline
+user_017,bas_session_017,2026-08-18T09:57:00,payment,Payment,1,baseline
+user_017,bas_session_017,2026-08-18T09:59:18,order_confirmation,Order Confirmation,1,baseline
+user_018,bas_session_018,2026-08-19T09:07:00,session_start,session_start,0,baseline
+user_018,bas_session_018,2026-08-19T09:19:00,product_search,Product Search,4,baseline
+user_018,bas_session_018,2026-08-19T09:34:00,product_details,Product Details,3,baseline
+user_018,bas_session_018,2026-08-19T09:42:00,add_to_cart,Add to Cart,3,baseline
+user_018,bas_session_018,2026-08-19T09:52:00,shipping_details,Shipping Details,3,baseline
+user_018,bas_session_018,2026-08-19T09:58:00,payment,Payment,2,baseline
+user_018,bas_session_018,2026-08-19T10:00:18,order_confirmation,Order Confirmation,2,baseline
+user_019,bas_session_019,2026-08-20T09:08:00,session_start,session_start,0,baseline
+user_019,bas_session_019,2026-08-20T09:20:00,product_search,Product Search,5,baseline
+user_019,bas_session_019,2026-08-20T09:35:00,product_details,Product Details,4,baseline
+user_019,bas_session_019,2026-08-20T09:43:00,add_to_cart,Add to Cart,2,baseline
+user_019,bas_session_019,2026-08-20T09:53:00,shipping_details,Shipping Details,2,baseline
+user_019,bas_session_019,2026-08-20T09:59:00,payment,Payment,1,baseline
+user_019,bas_session_019,2026-08-20T10:01:18,order_confirmation,Order Confirmation,1,baseline
+user_020,bas_session_020,2026-08-21T09:09:00,session_start,session_start,0,baseline
+user_020,bas_session_020,2026-08-21T09:21:00,product_search,Product Search,4,baseline
+user_020,bas_session_020,2026-08-21T09:36:00,product_details,Product Details,3,baseline
+user_020,bas_session_020,2026-08-21T09:44:00,add_to_cart,Add to Cart,2,baseline
+user_020,bas_session_020,2026-08-21T09:54:00,shipping_details,Shipping Details,2,baseline
+user_020,bas_session_020,2026-08-21T10:00:00,payment,Payment,1,baseline
+user_020,bas_session_020,2026-08-21T10:02:18,order_confirmation,Order Confirmation,1,baseline
+user_021,bas_session_021,2026-08-22T09:10:00,session_start,session_start,0,baseline
+user_021,bas_session_021,2026-08-22T09:22:00,product_search,Product Search,5,baseline
+user_021,bas_session_021,2026-08-22T09:37:00,product_details,Product Details,4,baseline
+user_021,bas_session_021,2026-08-22T09:45:00,add_to_cart,Add to Cart,3,baseline
+user_021,bas_session_021,2026-08-22T09:55:00,shipping_details,Shipping Details,3,baseline
+user_021,bas_session_021,2026-08-22T10:01:00,payment,Payment,2,baseline
+user_021,bas_session_021,2026-08-22T10:03:18,order_confirmation,Order Confirmation,2,baseline
+user_022,bas_session_022,2026-08-23T09:00:00,session_start,session_start,0,baseline
+user_022,bas_session_022,2026-08-23T09:12:00,product_search,Product Search,4,baseline
+user_022,bas_session_022,2026-08-23T09:27:00,product_details,Product Details,3,baseline
+user_022,bas_session_022,2026-08-23T09:35:00,add_to_cart,Add to Cart,2,baseline
+user_022,bas_session_022,2026-08-23T09:45:00,shipping_details,Shipping Details,2,baseline
+user_022,bas_session_022,2026-08-23T09:51:00,payment,Payment,1,baseline
+user_022,bas_session_022,2026-08-23T09:53:18,order_confirmation,Order Confirmation,1,baseline
+user_023,bas_session_023,2026-08-24T09:01:00,session_start,session_start,0,baseline
+user_023,bas_session_023,2026-08-24T09:13:00,product_search,Product Search,5,baseline
+user_023,bas_session_023,2026-08-24T09:28:00,product_details,Product Details,4,baseline
+user_023,bas_session_023,2026-08-24T09:36:00,add_to_cart,Add to Cart,2,baseline
+user_023,bas_session_023,2026-08-24T09:46:00,shipping_details,Shipping Details,2,baseline
+user_023,bas_session_023,2026-08-24T09:52:00,payment,Payment,1,baseline
+user_023,bas_session_023,2026-08-24T09:54:18,order_confirmation,Order Confirmation,1,baseline
+user_100,opt_session_100,2026-11-09T09:01:00,session_start,session_start,0,optimized
+user_100,opt_session_100,2026-11-09T09:02:12,product_search,Product Search,3,optimized
+user_100,opt_session_100,2026-11-09T09:03:36,product_details,Product Details,2,optimized
+user_100,opt_session_100,2026-11-09T09:04:30,add_to_cart,Add to Cart,1,optimized
+user_100,opt_session_100,2026-11-09T09:05:30,shipping_details,Shipping Details,1,optimized
+user_100,opt_session_100,2026-11-09T09:06:18,payment,Payment,1,optimized
+user_100,opt_session_100,2026-11-09T09:06:54,order_confirmation,Order Confirmation,1,optimized
+user_101,opt_session_101,2026-11-10T09:02:00,session_start,session_start,0,optimized
+user_101,opt_session_101,2026-11-10T09:03:12,product_search,Product Search,2,optimized
+user_101,opt_session_101,2026-11-10T09:04:36,product_details,Product Details,2,optimized
+user_101,opt_session_101,2026-11-10T09:05:30,add_to_cart,Add to Cart,1,optimized
+user_101,opt_session_101,2026-11-10T09:06:30,shipping_details,Shipping Details,1,optimized
+user_101,opt_session_101,2026-11-10T09:07:18,payment,Payment,1,optimized
+user_101,opt_session_101,2026-11-10T09:07:54,order_confirmation,Order Confirmation,1,optimized
+user_102,opt_session_102,2026-11-11T09:03:00,session_start,session_start,0,optimized
+user_102,opt_session_102,2026-11-11T09:04:12,product_search,Product Search,2,optimized
+user_102,opt_session_102,2026-11-11T09:05:36,product_details,Product Details,2,optimized
+user_102,opt_session_102,2026-11-11T09:06:30,add_to_cart,Add to Cart,1,optimized
+user_102,opt_session_102,2026-11-11T09:07:30,shipping_details,Shipping Details,1,optimized
+user_102,opt_session_102,2026-11-11T09:08:18,payment,Payment,1,optimized
+user_102,opt_session_102,2026-11-11T09:08:54,order_confirmation,Order Confirmation,1,optimized
+user_103,opt_session_103,2026-11-12T09:04:00,session_start,session_start,0,optimized
+user_103,opt_session_103,2026-11-12T09:05:12,product_search,Product Search,2,optimized
+user_103,opt_session_103,2026-11-12T09:06:36,product_details,Product Details,2,optimized
+user_103,opt_session_103,2026-11-12T09:07:30,add_to_cart,Add to Cart,2,optimized
+user_103,opt_session_103,2026-11-12T09:08:30,shipping_details,Shipping Details,1,optimized
+user_103,opt_session_103,2026-11-12T09:09:18,payment,Payment,1,optimized
+user_103,opt_session_103,2026-11-12T09:09:54,order_confirmation,Order Confirmation,1,optimized
+user_104,opt_session_104,2026-11-13T09:05:00,session_start,session_start,0,optimized
+user_104,opt_session_104,2026-11-13T09:06:12,product_search,Product Search,2,optimized
+user_104,opt_session_104,2026-11-13T09:07:36,product_details,Product Details,3,optimized
+user_104,opt_session_104,2026-11-13T09:08:30,add_to_cart,Add to Cart,1,optimized
+user_104,opt_session_104,2026-11-13T09:09:30,shipping_details,Shipping Details,1,optimized
+user_104,opt_session_104,2026-11-13T09:10:18,payment,Payment,1,optimized
+user_104,opt_session_104,2026-11-13T09:10:54,order_confirmation,Order Confirmation,1,optimized
+user_105,opt_session_105,2026-11-14T09:06:00,session_start,session_start,0,optimized
+user_105,opt_session_105,2026-11-14T09:07:12,product_search,Product Search,3,optimized
+user_105,opt_session_105,2026-11-14T09:08:36,product_details,Product Details,2,optimized
+user_105,opt_session_105,2026-11-14T09:09:30,add_to_cart,Add to Cart,1,optimized
+user_105,opt_session_105,2026-11-14T09:10:30,shipping_details,Shipping Details,1,optimized
+user_105,opt_session_105,2026-11-14T09:11:18,payment,Payment,1,optimized
+user_105,opt_session_105,2026-11-14T09:11:54,order_confirmation,Order Confirmation,1,optimized
+user_106,opt_session_106,2026-11-15T09:07:00,session_start,session_start,0,optimized
+user_106,opt_session_106,2026-11-15T09:08:12,product_search,Product Search,2,optimized
+user_106,opt_session_106,2026-11-15T09:09:36,product_details,Product Details,2,optimized
+user_106,opt_session_106,2026-11-15T09:10:30,add_to_cart,Add to Cart,1,optimized
+user_106,opt_session_106,2026-11-15T09:11:30,shipping_details,Shipping Details,1,optimized
+user_106,opt_session_106,2026-11-15T09:12:18,payment,Payment,1,optimized
+user_106,opt_session_106,2026-11-15T09:12:54,order_confirmation,Order Confirmation,1,optimized
+user_107,opt_session_107,2026-11-16T09:08:00,session_start,session_start,0,optimized
+user_107,opt_session_107,2026-11-16T09:09:12,product_search,Product Search,2,optimized
+user_107,opt_session_107,2026-11-16T09:10:36,product_details,Product Details,2,optimized
+user_107,opt_session_107,2026-11-16T09:11:30,add_to_cart,Add to Cart,1,optimized
+user_107,opt_session_107,2026-11-16T09:12:30,shipping_details,Shipping Details,1,optimized
+user_107,opt_session_107,2026-11-16T09:13:18,payment,Payment,1,optimized
+user_107,opt_session_107,2026-11-16T09:13:54,order_confirmation,Order Confirmation,1,optimized
+user_108,opt_session_108,2026-11-17T09:09:00,session_start,session_start,0,optimized
+user_108,opt_session_108,2026-11-17T09:10:12,product_search,Product Search,2,optimized
+user_108,opt_session_108,2026-11-17T09:11:36,product_details,Product Details,2,optimized
+user_108,opt_session_108,2026-11-17T09:12:30,add_to_cart,Add to Cart,2,optimized
+user_108,opt_session_108,2026-11-17T09:13:30,shipping_details,Shipping Details,1,optimized
+user_108,opt_session_108,2026-11-17T09:14:18,payment,Payment,1,optimized
+user_108,opt_session_108,2026-11-17T09:14:54,order_confirmation,Order Confirmation,1,optimized
+user_109,opt_session_109,2026-11-18T09:10:00,session_start,session_start,0,optimized
+user_109,opt_session_109,2026-11-18T09:11:12,product_search,Product Search,2,optimized
+user_109,opt_session_109,2026-11-18T09:12:36,product_details,Product Details,3,optimized
+user_109,opt_session_109,2026-11-18T09:13:30,add_to_cart,Add to Cart,1,optimized
+user_109,opt_session_109,2026-11-18T09:14:30,shipping_details,Shipping Details,1,optimized
+user_109,opt_session_109,2026-11-18T09:15:18,payment,Payment,1,optimized
+user_109,opt_session_109,2026-11-18T09:15:54,order_confirmation,Order Confirmation,1,optimized
+user_110,opt_session_110,2026-11-19T09:00:00,session_start,session_start,0,optimized
+user_110,opt_session_110,2026-11-19T09:01:12,product_search,Product Search,3,optimized
+user_110,opt_session_110,2026-11-19T09:02:36,product_details,Product Details,2,optimized
+user_110,opt_session_110,2026-11-19T09:03:30,add_to_cart,Add to Cart,1,optimized
+user_110,opt_session_110,2026-11-19T09:04:30,shipping_details,Shipping Details,1,optimized
+user_110,opt_session_110,2026-11-19T09:05:18,payment,Payment,1,optimized
+user_110,opt_session_110,2026-11-19T09:05:54,order_confirmation,Order Confirmation,1,optimized
+user_111,opt_session_111,2026-11-20T09:01:00,session_start,session_start,0,optimized
+user_111,opt_session_111,2026-11-20T09:02:12,product_search,Product Search,2,optimized
+user_111,opt_session_111,2026-11-20T09:03:36,product_details,Product Details,2,optimized
+user_111,opt_session_111,2026-11-20T09:04:30,add_to_cart,Add to Cart,1,optimized
+user_111,opt_session_111,2026-11-20T09:05:30,shipping_details,Shipping Details,1,optimized
+user_111,opt_session_111,2026-11-20T09:06:18,payment,Payment,1,optimized
+user_111,opt_session_111,2026-11-20T09:06:54,order_confirmation,Order Confirmation,1,optimized
+user_112,opt_session_112,2026-11-21T09:02:00,session_start,session_start,0,optimized
+user_112,opt_session_112,2026-11-21T09:03:12,product_search,Product Search,2,optimized
+user_112,opt_session_112,2026-11-21T09:04:36,product_details,Product Details,2,optimized
+user_112,opt_session_112,2026-11-21T09:05:30,add_to_cart,Add to Cart,1,optimized
+user_112,opt_session_112,2026-11-21T09:06:30,shipping_details,Shipping Details,1,optimized
+user_112,opt_session_112,2026-11-21T09:07:18,payment,Payment,1,optimized
+user_112,opt_session_112,2026-11-21T09:07:54,order_confirmation,Order Confirmation,1,optimized
+user_113,opt_session_113,2026-11-22T09:03:00,session_start,session_start,0,optimized
+user_113,opt_session_113,2026-11-22T09:04:12,product_search,Product Search,2,optimized
+user_113,opt_session_113,2026-11-22T09:05:36,product_details,Product Details,2,optimized
+user_113,opt_session_113,2026-11-22T09:06:30,add_to_cart,Add to Cart,2,optimized
+user_113,opt_session_113,2026-11-22T09:07:30,shipping_details,Shipping Details,1,optimized
+user_113,opt_session_113,2026-11-22T09:08:18,payment,Payment,1,optimized
+user_113,opt_session_113,2026-11-22T09:08:54,order_confirmation,Order Confirmation,1,optimized
+user_114,opt_session_114,2026-11-23T09:04:00,session_start,session_start,0,optimized
+user_114,opt_session_114,2026-11-23T09:05:12,product_search,Product Search,2,optimized
+user_114,opt_session_114,2026-11-23T09:06:36,product_details,Product Details,3,optimized
+user_114,opt_session_114,2026-11-23T09:07:30,add_to_cart,Add to Cart,1,optimized
+user_114,opt_session_114,2026-11-23T09:08:30,shipping_details,Shipping Details,1,optimized
+user_114,opt_session_114,2026-11-23T09:09:18,payment,Payment,1,optimized
+user_114,opt_session_114,2026-11-23T09:09:54,order_confirmation,Order Confirmation,1,optimized
+user_115,opt_session_115,2026-11-24T09:05:00,session_start,session_start,0,optimized
+user_115,opt_session_115,2026-11-24T09:06:12,product_search,Product Search,3,optimized
+user_115,opt_session_115,2026-11-24T09:07:36,product_details,Product Details,2,optimized
+user_115,opt_session_115,2026-11-24T09:08:30,add_to_cart,Add to Cart,1,optimized
+user_115,opt_session_115,2026-11-24T09:09:30,shipping_details,Shipping Details,1,optimized
+user_115,opt_session_115,2026-11-24T09:10:18,payment,Payment,1,optimized
+user_115,opt_session_115,2026-11-24T09:10:54,order_confirmation,Order Confirmation,1,optimized
+user_116,opt_session_116,2026-11-25T09:06:00,session_start,session_start,0,optimized
+user_116,opt_session_116,2026-11-25T09:07:12,product_search,Product Search,2,optimized
+user_116,opt_session_116,2026-11-25T09:08:36,product_details,Product Details,2,optimized
+user_116,opt_session_116,2026-11-25T09:09:30,add_to_cart,Add to Cart,1,optimized
+user_116,opt_session_116,2026-11-25T09:10:30,shipping_details,Shipping Details,1,optimized
+user_116,opt_session_116,2026-11-25T09:11:18,payment,Payment,1,optimized
+user_116,opt_session_116,2026-11-25T09:11:54,order_confirmation,Order Confirmation,1,optimized
+user_117,opt_session_117,2026-11-26T09:07:00,session_start,session_start,0,optimized
+user_117,opt_session_117,2026-11-26T09:08:12,product_search,Product Search,2,optimized
+user_117,opt_session_117,2026-11-26T09:09:36,product_details,Product Details,2,optimized
+user_117,opt_session_117,2026-11-26T09:10:30,add_to_cart,Add to Cart,1,optimized
+user_117,opt_session_117,2026-11-26T09:11:30,shipping_details,Shipping Details,1,optimized
+user_117,opt_session_117,2026-11-26T09:12:18,payment,Payment,1,optimized
+user_117,opt_session_117,2026-11-26T09:12:54,order_confirmation,Order Confirmation,1,optimized
+user_118,opt_session_118,2026-11-27T09:08:00,session_start,session_start,0,optimized
+user_118,opt_session_118,2026-11-27T09:09:12,product_search,Product Search,2,optimized
+user_118,opt_session_118,2026-11-27T09:10:36,product_details,Product Details,2,optimized
+user_118,opt_session_118,2026-11-27T09:11:30,add_to_cart,Add to Cart,2,optimized
+user_118,opt_session_118,2026-11-27T09:12:30,shipping_details,Shipping Details,1,optimized
+user_118,opt_session_118,2026-11-27T09:13:18,payment,Payment,1,optimized
+user_118,opt_session_118,2026-11-27T09:13:54,order_confirmation,Order Confirmation,1,optimized
+user_119,opt_session_119,2026-11-28T09:09:00,session_start,session_start,0,optimized
+user_119,opt_session_119,2026-11-28T09:10:12,product_search,Product Search,2,optimized
+user_119,opt_session_119,2026-11-28T09:11:36,product_details,Product Details,3,optimized
+user_119,opt_session_119,2026-11-28T09:12:30,add_to_cart,Add to Cart,1,optimized
+user_119,opt_session_119,2026-11-28T09:13:30,shipping_details,Shipping Details,1,optimized
+user_119,opt_session_119,2026-11-28T09:14:18,payment,Payment,1,optimized
+user_119,opt_session_119,2026-11-28T09:14:54,order_confirmation,Order Confirmation,1,optimized
+user_120,opt_session_120,2026-11-29T09:10:00,session_start,session_start,0,optimized
+user_120,opt_session_120,2026-11-29T09:11:12,product_search,Product Search,3,optimized
+user_120,opt_session_120,2026-11-29T09:12:36,product_details,Product Details,2,optimized
+user_120,opt_session_120,2026-11-29T09:13:30,add_to_cart,Add to Cart,1,optimized
+user_120,opt_session_120,2026-11-29T09:14:30,shipping_details,Shipping Details,1,optimized
+user_120,opt_session_120,2026-11-29T09:15:18,payment,Payment,1,optimized
+user_120,opt_session_120,2026-11-29T09:15:54,order_confirmation,Order Confirmation,1,optimized
+user_121,opt_session_121,2026-11-30T09:00:00,session_start,session_start,0,optimized
+user_121,opt_session_121,2026-11-30T09:01:12,product_search,Product Search,2,optimized
+user_121,opt_session_121,2026-11-30T09:02:36,product_details,Product Details,2,optimized
+user_121,opt_session_121,2026-11-30T09:03:30,add_to_cart,Add to Cart,1,optimized
+user_121,opt_session_121,2026-11-30T09:04:30,shipping_details,Shipping Details,1,optimized
+user_121,opt_session_121,2026-11-30T09:05:18,payment,Payment,1,optimized
+user_121,opt_session_121,2026-11-30T09:05:54,order_confirmation,Order Confirmation,1,optimized
+user_122,opt_session_122,2026-12-01T09:01:00,session_start,session_start,0,optimized
+user_122,opt_session_122,2026-12-01T09:02:12,product_search,Product Search,2,optimized
+user_122,opt_session_122,2026-12-01T09:03:36,product_details,Product Details,2,optimized
+user_122,opt_session_122,2026-12-01T09:04:30,add_to_cart,Add to Cart,1,optimized
+user_122,opt_session_122,2026-12-01T09:05:30,shipping_details,Shipping Details,1,optimized
+user_122,opt_session_122,2026-12-01T09:06:18,payment,Payment,1,optimized
+user_122,opt_session_122,2026-12-01T09:06:54,order_confirmation,Order Confirmation,1,optimized
+user_123,opt_session_123,2026-12-02T09:02:00,session_start,session_start,0,optimized
+user_123,opt_session_123,2026-12-02T09:03:12,product_search,Product Search,2,optimized
+user_123,opt_session_123,2026-12-02T09:04:36,product_details,Product Details,2,optimized
+user_123,opt_session_123,2026-12-02T09:05:30,add_to_cart,Add to Cart,2,optimized
+user_123,opt_session_123,2026-12-02T09:06:30,shipping_details,Shipping Details,1,optimized
+user_123,opt_session_123,2026-12-02T09:07:18,payment,Payment,1,optimized
+user_123,opt_session_123,2026-12-02T09:07:54,order_confirmation,Order Confirmation,1,optimized
